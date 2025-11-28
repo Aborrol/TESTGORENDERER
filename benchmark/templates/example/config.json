@@ -1,0 +1,143 @@
+{
+  "version": "1.0",
+  "video": {
+    "width": 1000,
+    "height": 1000,
+    "fps": 30,
+    "duration": 12.5
+  },
+  "layers": [
+    {
+      "id": "background",
+      "type": "color",
+      "zIndex": 0,
+      "color": "#FFFFFF"
+    },
+    {
+      "id": "product_image",
+      "type": "image",
+      "zIndex": 10,
+      "source": "{{product_image_url}}",
+      "position": { "x": 500, "y": 500 },
+      "size": { "width": 400, "height": 400 },
+      "anchor": "center",
+      "animations": [
+        {
+          "type": "scale",
+          "from": 0.8,
+          "to": 1.0,
+          "easing": "easeOutCubic",
+          "duration": 1.0,
+          "delay": 0.5
+        },
+        {
+          "type": "fade",
+          "from": 0.0,
+          "to": 1.0,
+          "easing": "easeOutQuad",
+          "duration": 0.8,
+          "delay": 0.5
+        },
+        {
+          "type": "fade",
+          "from": 1.0,
+          "to": 0.0,
+          "easing": "easeInQuad",
+          "duration": 0.8,
+          "delay": 11.5
+        }
+      ]
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "zIndex": 20,
+      "content": "{{product_title}}",
+      "font": "assets/fonts/Lato-Bold.ttf",
+      "fontSize": 48,
+      "color": "#000000",
+      "position": { "x": 500, "y": 100 },
+      "anchor": "center",
+      "maxWidth": 800,
+      "animations": [
+        {
+          "type": "fade",
+          "from": 0.0,
+          "to": 1.0,
+          "easing": "easeOutQuad",
+          "duration": 0.8,
+          "delay": 0.2
+        },
+        {
+          "type": "slide",
+          "from": { "x": 500, "y": 50 },
+          "to": { "x": 500, "y": 100 },
+          "easing": "easeOutCubic",
+          "duration": 0.8,
+          "delay": 0.2
+        },
+        {
+          "type": "fade",
+          "from": 1.0,
+          "to": 0.0,
+          "easing": "easeInQuad",
+          "duration": 0.6,
+          "delay": 11.7
+        }
+      ]
+    },
+    {
+      "id": "usp",
+      "type": "text",
+      "zIndex": 21,
+      "content": "{{product_usp}}",
+      "font": "assets/fonts/Lato-Regular.ttf",
+      "fontSize": 32,
+      "color": "#FF5722",
+      "position": { "x": 500, "y": 850 },
+      "anchor": "center",
+      "animations": [
+        {
+          "type": "slide",
+          "from": { "x": 500, "y": 1100 },
+          "to": { "x": 500, "y": 850 },
+          "easing": "easeOutQuad",
+          "duration": 1.2,
+          "delay": 0.8
+        },
+        {
+          "type": "fade",
+          "from": 0.0,
+          "to": 1.0,
+          "easing": "easeOutQuad",
+          "duration": 0.8,
+          "delay": 0.8
+        },
+        {
+          "type": "scale",
+          "from": 1.0,
+          "to": 1.1,
+          "easing": "easeInOutQuad",
+          "duration": 0.5,
+          "delay": 2.5
+        },
+        {
+          "type": "scale",
+          "from": 1.1,
+          "to": 1.0,
+          "easing": "easeInOutQuad",
+          "duration": 0.5,
+          "delay": 3.0
+        },
+        {
+          "type": "fade",
+          "from": 1.0,
+          "to": 0.0,
+          "easing": "easeInQuad",
+          "duration": 0.8,
+          "delay": 11.5
+        }
+      ]
+    }
+  ]
+}
